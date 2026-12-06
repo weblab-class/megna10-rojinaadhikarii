@@ -1,6 +1,6 @@
 # Flow State
 
-Flow State helps MIT students find places to study on campus. Explore an interactive map, filter by amenities like Wi-Fi and outlets, and read reviews to find a spot that works for you.
+Flow State helps MIT students find places to study on campus. Explore study spots using an interactive map, filter by amenities like Wi-Fi and outlets, and read reviews to find a spot that works for you.
 
 [Try Flow State](https://megna10-rojinaadhikarii-6.onrender.com/)
 
